@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>StormMonitor quick start guide</title>
+<meta name="description" content="Set up and use your StormMonitor.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<div class="page">
+
+<header>
+  <img src="../favicon.svg" width="26" height="26" alt="">
+  StormMonitor
+  <a href="../">Software update</a>
+</header>
+
+<main>
+<h1>Quick start guide</h1>
+<p>Setting up takes a few minutes. You need your phone, your home WiFi password and your ZIP code.</p>
+
+<div class="important">
+  <h2>Please read this first</h2>
+  <p>StormMonitor makes no sound. It needs power and WiFi, and warnings can arrive late. <b>It does not replace a weather radio or the emergency alerts on your phone.</b> Keep using both.</p>
+  <p>It works in the United States only.</p>
+</div>
+
+<nav aria-label="Contents">
+  <ol>
+    <li><a href="#setup">Set it up</a></li>
+    <li><a href="#screens">The screens</a></li>
+    <li><a href="#warnings">When there is a warning</a></li>
+    <li><a href="#phone">Your phone</a></li>
+    <li><a href="#settings">Settings</a></li>
+    <li><a href="#gift">Give it as a gift</a></li>
+    <li><a href="#updates">Software updates</a></li>
+    <li><a href="#lan">LAN mode</a></li>
+    <li><a href="#help">If something goes wrong</a></li>
+    <li><a href="#data">Where the information comes from</a></li>
+  </ol>
+</nav>
+
+<section id="setup">
+  <h2>1. Set it up</h2>
+  <div class="split">
+    <div>
+      <ol>
+        <li>Plug StormMonitor into a USB power supply, such as a phone charger.</li>
+        <li><b>On your phone</b>, point the camera at the code on StormMonitor's screen and tap Join. Or open your phone's WiFi settings and join <b>StormMonitor</b> with the password <b>stormmonitor</b>.</li>
+        <li>StormMonitor now shows a second code. <b>Scan that one too.</b> It opens the setup page on your phone. On Android a "Sign in" notice may pop up instead: tap it.</li>
+        <li>On that page, tap <b>your home WiFi</b>.</li>
+        <li>Type <b>your home WiFi password</b>, the one for your internet at home. <b>Not</b> "stormmonitor".</li>
+        <li>Check the time zone and tap <b>Connect</b>. StormMonitor restarts and joins your WiFi.</li>
+        <li>Read the notice on its screen and tap <b>I understand</b>. A code for this guide follows. Tap <b>Done</b>.</li>
+        <li>Type your <b>ZIP code</b> on its screen. The radar for your area appears.</li>
+      </ol>
+      <table>
+        <tr><td>Your phone says "no internet"</td><td>That's expected. Stay connected until you have tapped Connect.</td></tr>
+        <tr><td>The second code won't open</td><td>Type <b>192.168.4.1</b> into your phone's web browser.</td></tr>
+        <tr><td>Wrong password</td><td>The setup screen comes back and says so. Try again.</td></tr>
+        <tr><td>Which WiFi works</td><td>2.4&nbsp;GHz networks. WiFi that makes you sign in on a web page, as in hotels, doesn't work.</td></tr>
+      </table>
+    </div>
+    <div>
+      <figure><img src="img/setup-1.png" width="640" height="480" alt="Step 1: a code to scan with your phone"></figure>
+      <figure><img src="img/setup-3.png" width="640" height="480" alt="Step 3: pick your home WiFi on your phone and type its password"></figure>
+      <figure><img src="img/zip.png" width="640" height="480" loading="lazy" alt="The number pad for your ZIP code"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="screens">
+  <h2>2. The screens</h2>
+  <div class="split">
+    <div>
+      <p>Use the arrows at the bottom to move between screens, or tap the middle button for the list.</p>
+      <table>
+        <tr><td>Radar</td><td>Rain over the last two hours, moving, with roads, county and state lines, your places and warning outlines. Tap to switch between local, region and country. Drag to look around, then tap <b>Home</b> to come back. The time at the bottom is when the picture was made.</td></tr>
+        <tr><td>Now</td><td>The time, the conditions outside and whether there are warnings for home</td></tr>
+        <tr><td>Warnings</td><td>Every warning for your places, most serious first. Tap one to read it.</td></tr>
+        <tr><td>Storm risk</td><td>Today's official outlook, with the chances of tornadoes, large hail and damaging wind</td></tr>
+        <tr><td>Next hours</td><td>Temperature, wind and chance of rain for the next 12 hours</td></tr>
+        <tr><td>Lightning</td><td>Whether there has been lightning in your area in the last 15 minutes. It can't say how far away a strike was.</td></tr>
+        <tr><td>Hurricanes</td><td>Tropical storms and hurricanes, shown only when there are some</td></tr>
+        <tr><td>My places</td><td>Up to five places, such as home, work, school or a parent's house</td></tr>
+        <tr><td>Storm log</td><td>Past warnings and when they came</td></tr>
+      </table>
+      <p><b>"Rain in about 25 min (estimate)"</b> is StormMonitor's own reckoning from how the last radar pictures moved. It is not a forecast, and it is left out when the movement isn't clear.</p>
+    </div>
+    <div>
+      <figure><img src="img/demo-radar-warned.png" width="640" height="480" loading="lazy" alt="The radar with a tornado warning outline"><figcaption>The storm replay: December 10, 2021.</figcaption></figure>
+      <figure><img src="img/now-calm.png" width="640" height="480" loading="lazy" alt="The Now screen with the time, temperature and warning status"></figure>
+      <figure><img src="img/places.png" width="640" height="480" loading="lazy" alt="My places, each with its highest warning"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="warnings">
+  <h2>3. When there is a warning</h2>
+  <div class="split">
+    <div>
+      <p>A warning for one of your places fills the screen, with what it is, how long it lasts and what to do. Tap <b>Details</b> for the full text, or <b>OK</b> to close it. There is no sound.</p>
+      <p>A watch or advisory shows as a band at the top of the radar.</p>
+      <p>While a warning or watch is in force, StormMonitor is in storm mode: it turns the screen up, shows the radar and checks more often.</p>
+      <table>
+        <tr><td>Inside or nearby</td><td>"Inside" means the National Weather Service lists your place in the warning. "Nearby" means its outline comes within about 25 miles.</td></tr>
+        <tr><td>At night</td><td>Warnings light the screen. To keep it dim instead, open Settings, Weather, Night warnings.</td></tr>
+        <tr><td>Safe room plan</td><td>Write a short plan on your phone, such as "Basement, bring the dog". It shows with tornado warnings.</td></tr>
+        <tr><td>Which warnings interrupt</td><td>Choose for each place, under My places</td></tr>
+        <tr><td>Try it</td><td>Settings, Weather, <b>Test alert</b> shows a practice warning, marked as a test.</td></tr>
+        <tr><td>See a real storm</td><td>Settings, Weather, <b>Storm replay</b> plays the night of December 10, 2021 in Kentucky, marked DEMO. A real warning ends it at once.</td></tr>
+      </table>
+      <p>If StormMonitor can't check for warnings for five minutes, it says <b>CAN'T CHECK FOR WARNINGS</b> in large letters. Use your weather radio or phone until that goes away.</p>
+    </div>
+    <div>
+      <figure><img src="img/takeover.png" width="640" height="480" loading="lazy" alt="A tornado warning filling the screen"></figure>
+      <figure><img src="img/alerts.png" width="640" height="480" loading="lazy" alt="The list of warnings"></figure>
+      <figure><img src="img/alerts-cant.png" width="640" height="480" loading="lazy" alt="Can't check for warnings, in large letters"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="phone">
+  <h2>4. Your phone</h2>
+  <div class="split">
+    <div>
+      <p>See warnings and change StormMonitor from your phone, at home or away. There's no app to install and no account to make.</p>
+      <h3>Connect your phone</h3>
+      <ol>
+        <li>On StormMonitor, open the list of screens, then <b>Settings</b>, then <b>System</b>.</li>
+        <li>Tap <b>Set up</b> beside Phone control, then <b>Turn on</b>.</li>
+        <li>Point your phone's camera at the code on its screen and open the link.</li>
+        <li>Bookmark the page so you can come back to it.</li>
+      </ol>
+      <p>Your phone needs its normal internet here, not the StormMonitor network from setup.</p>
+      <h3>What you can do</h3>
+      <table>
+        <tr><td>Warnings</td><td>See what is in force for every place you saved</td></tr>
+        <tr><td>Family check-in</td><td>During a warning, type your name and tap <b>I'm safe</b>. It shows on StormMonitor.</td></tr>
+        <tr><td>My places</td><td>Add them by ZIP code or your phone's location, name them, and choose what interrupts for each</td></tr>
+        <tr><td>On its screen</td><td>Send a message, show a screen, send a test alert or play the storm replay</td></tr>
+        <tr><td>Radar and screens</td><td>Radar view and speed, color-blind colors, and which screens take turns</td></tr>
+        <tr><td>Plan and messages</td><td>Your safe room plan, a welcome message, and a name for this StormMonitor</td></tr>
+        <tr><td>Phones</td><td>See the paired phones and remove one, or add another StormMonitor to this phone</td></tr>
+      </table>
+      <p>If you haven't opened the page for a while, the first change can take a few minutes to arrive. After that it takes seconds. During a storm StormMonitor checks at least once a minute.</p>
+      <h3>Put an icon on your iPhone</h3>
+      <ol>
+        <li>Open the page in <b>Safari</b> and wait until your StormMonitor shows.</li>
+        <li>Tap the Share button, then <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+        <li>Open the new icon the same day. After that it stays connected.</li>
+      </ol>
+      <h3>Add another phone, or stop</h3>
+      <p>Open <b>Settings &gt; System &gt; Phone control</b> on StormMonitor. <b>Add a phone</b> shows a new code. Each code connects one phone and lasts 10 minutes, so only show it to someone you want in control. <b>Turn off</b> disconnects every phone.</p>
+      <p>While phone control is on, your settings, places and plan are also stored on StormMonitor's server. Turning it off erases them there. <a href="https://stormmonitor.hegadi-shivam.workers.dev/privacy">Privacy</a></p>
+    </div>
+    <div>
+      <figure><img src="img/phone-code.png" width="640" height="480" loading="lazy" alt="The Phone control screen with a code to scan"><figcaption>Scan the code on your own StormMonitor. This one is only a picture.</figcaption></figure>
+      <figure><img src="img/message.png" width="640" height="480" loading="lazy" alt="A message from a phone filling the screen"><figcaption>A message sent from a phone.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="settings">
+  <h2>5. Settings</h2>
+  <div class="split">
+    <div>
+      <p>Open the list of screens and tap <b>Settings</b>. There are three tabs, and each scrolls.</p>
+      <h3>Weather</h3>
+      <table>
+        <tr><td>My places</td><td>Add, rename or remove places, by ZIP code</td></tr>
+        <tr><td>Night warnings</td><td>Light the screen, or keep it dim</td></tr>
+        <tr><td>Screen at night</td><td>Dim, or off. A touch wakes it.</td></tr>
+        <tr><td>Units, Radar speed</td><td>Fahrenheit or Celsius, and how fast the radar moves</td></tr>
+        <tr><td>Screens take turns</td><td>Off, or how long each screen stays. Choose which ones. It pauses during a storm.</td></tr>
+        <tr><td>Test alert, Storm replay</td><td>See what a warning looks like</td></tr>
+        <tr><td>Set up as a gift</td><td><a href="#gift">Give it as a gift</a></td></tr>
+      </table>
+      <h3>Display</h3>
+      <table>
+        <tr><td>Light theme, Accent color, Brightness</td><td>How it looks</td></tr>
+        <tr><td>Screensaver</td><td>Off until you choose a delay</td></tr>
+        <tr><td>Night dimming</td><td>The hours when it is dim</td></tr>
+        <tr><td>Color-blind palette, Animations</td><td>Easier colors, or a still screen</td></tr>
+      </table>
+      <h3>System</h3>
+      <table>
+        <tr><td>WiFi</td><td>Tap Change to use a different network</td></tr>
+        <tr><td>Phone control</td><td><a href="#phone">Your phone</a></td></tr>
+        <tr><td>LAN mode</td><td><a href="#lan">Stay off StormMonitor's server</a></td></tr>
+        <tr><td>Software update</td><td><a href="#updates">Look for a new version</a></td></tr>
+        <tr><td>Time zone, 24-hour clock</td><td>How the time is shown</td></tr>
+        <tr><td>Touch screen</td><td>Calibrate it if touches land in the wrong place</td></tr>
+        <tr><td>Invert colors</td><td>Only if colors look like a negative</td></tr>
+        <tr><td>Factory reset</td><td>Forgets your WiFi, places and settings, and starts again from setup</td></tr>
+      </table>
+      <p>The version and your Unit ID are at the bottom of System.</p>
+    </div>
+    <div>
+      <figure><img src="img/settings-weather.png" width="640" height="480" loading="lazy" alt="Weather settings"></figure>
+      <figure><img src="img/settings-display.png" width="640" height="480" loading="lazy" alt="Display settings"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="gift">
+  <h2>6. Give it as a gift</h2>
+  <ol>
+    <li>Set it up on your own WiFi, as above.</li>
+    <li>Set the other person's ZIP code as home, and the look they would like.</li>
+    <li>From your phone, you can write a welcome message and a safe room plan.</li>
+    <li>On StormMonitor, open Settings, Weather, and tap <b>Set up as a gift</b> twice.</li>
+  </ol>
+  <p>It forgets your WiFi and your phone, keeps the places and looks, and restarts ready to be boxed. The person who receives it only adds their WiFi.</p>
+</section>
+
+<section id="updates">
+  <h2>7. Software updates</h2>
+  <div class="split">
+    <div>
+      <p>New software arrives over WiFi. When a version is ready, StormMonitor says so on its screen.</p>
+      <table>
+        <tr><td>Update now</td><td>Downloads and installs it. Keep StormMonitor plugged in until it restarts.</td></tr>
+        <tr><td>Later</td><td>Asks again the next day</td></tr>
+      </table>
+      <p>Your WiFi and settings are kept. Nothing installs unless you say so.</p>
+      <p>To look for a new version yourself, open <b>Settings &gt; System</b> and tap <b>Check</b> beside Software update. StormMonitor also checks when you plug it in and every few hours.</p>
+      <p>If a download is interrupted, nothing changes. If a new version doesn't start properly, StormMonitor goes back to the one before.</p>
+    </div>
+    <div>
+      <figure><img src="img/update-notice.png" width="640" height="480" loading="lazy" alt="The update notice with Later and Update now"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="lan">
+  <h2>8. LAN mode</h2>
+  <p>LAN mode keeps StormMonitor off our server. Radar, warnings and weather still come in over your WiFi.</p>
+  <table>
+    <tr><td>Turn it on</td><td>Open <b>Settings &gt; System</b> and tap the button beside LAN mode. If phone control is on, it asks you to confirm.</td></tr>
+    <tr><td>What stops</td><td>Control from your phone, and software updates over WiFi</td></tr>
+    <tr><td>What's erased</td><td>If phone control was on, StormMonitor sends the server one last message to delete what it held. Your phones are disconnected.</td></tr>
+    <tr><td>Turn it off</td><td>Tap the same button. Updates work again. To use your phone, connect it again with a new code.</td></tr>
+  </table>
+</section>
+
+<section id="help">
+  <h2>9. If something goes wrong</h2>
+
+  <h3>Setting up</h3>
+  <dl>
+    <dt>No setup page appears on my phone</dt>
+    <dd>Scan the second code on StormMonitor's screen, or type 192.168.4.1 into your phone's browser. If the page still won't load on Android, turn mobile data off until you're done.</dd>
+    <dt>My phone keeps leaving the StormMonitor network</dt>
+    <dd>That network has no internet, so some phones switch away from it. Forget StormMonitor in your phone's WiFi settings, then scan the first code again. If your phone asks, choose to stay connected.</dd>
+    <dt>My network isn't listed</dt>
+    <dd>It must be 2.4&nbsp;GHz. Tap Scan again, or choose Other network and type the name.</dd>
+  </dl>
+
+  <h3>The screen</h3>
+  <dl>
+    <dt>It says "No WiFi"</dt>
+    <dd>Check your router, then wait a minute. To pick a different network, open Settings &gt; System and tap Change next to WiFi.</dd>
+    <dt>Touches land in the wrong place</dt>
+    <dd>Hold a finger on the screen while you plug it in. Calibration starts: touch each crosshair and lift. You can also find it under Settings &gt; System &gt; Touch screen.</dd>
+    <dt>Colors look like a negative</dt>
+    <dd>Open Settings &gt; System and turn on Invert colors.</dd>
+    <dt>The screen goes dark at night</dt>
+    <dd>That's Night dimming, under Settings &gt; Display, and Screen at night under Settings &gt; Weather. Touch the screen to wake it.</dd>
+    <dt>"Radar unavailable" or an old time on the radar</dt>
+    <dd>The radar service or your internet is not answering. It tries again by itself. Don't rely on an old picture.</dd>
+    <dt>It says CAN'T CHECK FOR WARNINGS</dt>
+    <dd>Check your router and internet. Use a weather radio or your phone's alerts until it goes away.</dd>
+  </dl>
+
+  <h3>Your phone</h3>
+  <dl>
+    <dt>My phone says StormMonitor is offline</dt>
+    <dd>Check that it's plugged in and on WiFi, then give it a few minutes. Settings &gt; System &gt; Phone control shows whether it can reach the server.</dd>
+    <dt>The pairing code doesn't work</dt>
+    <dd>Each code connects one phone and lasts 10 minutes. Use the one on the screen now.</dd>
+    <dt>The Home Screen icon asks for a code</dt>
+    <dd>Delete the icon. Open the page in Safari, add it to the Home Screen again and open it the same day. Or on StormMonitor tap Add a phone and type the code into the icon.</dd>
+    <dt>Phone control or Software update says "Not available in LAN mode"</dt>
+    <dd>Turn LAN mode off, under Settings &gt; System.</dd>
+  </dl>
+
+  <h3>Updates and starting again</h3>
+  <dl>
+    <dt>"Update didn't finish"</dt>
+    <dd>Nothing was changed. Tap OK, then try again from Settings &gt; System &gt; Software update.</dd>
+    <dt>Start again from new</dt>
+    <dd>Open Settings &gt; System &gt; Factory reset and tap twice. This forgets your WiFi and settings. If phone control was on, the copy on the server is erased once StormMonitor is back on WiFi.</dd>
+  </dl>
+</section>
+
+<section id="data">
+  <h2>10. Where the information comes from</h2>
+  <table>
+    <tr><td>Radar, warnings, forecasts, conditions</td><td>National Weather Service</td></tr>
+    <tr><td>Storm risk</td><td>Storm Prediction Center</td></tr>
+    <tr><td>Hurricanes</td><td>National Hurricane Center</td></tr>
+    <tr><td>Lightning</td><td>National Oceanic and Atmospheric Administration</td></tr>
+    <tr><td>Maps and ZIP codes</td><td>US Census Bureau</td></tr>
+    <tr><td>Storm replay pictures</td><td>Iowa State University, Iowa Environmental Mesonet</td></tr>
+  </table>
+  <p>StormMonitor is not made or endorsed by any of them.</p>
+</section>
+</main>
+
+<footer>StormMonitor does not replace a weather radio or the emergency alerts on your phone. &copy; 2026 Shivam Hegadi</footer>
+</div>
+</body>
+</html>
